@@ -1,0 +1,18 @@
+{
+  "note": "Synthetic institutions and test tokens. Nothing here is a real credential.",
+  "network": "local-devchain",
+  "chainId": 1337,
+  "clock": "2030-01-01T11:00:00Z",
+  "actors": [
+    {"alias": "R", "institution": "NORTH", "roles": ["requester"], "token": "test-token-requester-r"},
+    {"alias": "Q", "institution": "NORTH", "roles": ["requester", "approver"], "token": "test-token-requester-approver-q"},
+    {"alias": "B", "institution": "NORTH", "roles": ["buyer"], "token": "test-token-buyer-b"},
+    {"alias": "C", "institution": "WEST", "roles": ["buyer"], "token": "test-token-buyer-c"},
+    {"alias": "S", "institution": "SOUTH", "roles": ["seller"], "token": "test-token-seller-s"},
+    {"alias": "O", "institution": "OPS", "roles": ["approver"], "token": "test-token-approver-o"},
+    {"alias": "D", "institution": "OPS", "roles": ["dispatcher"], "token": ""},
+    {"alias": "A", "institution": "OPS", "roles": ["admin"], "token": ""}
+  ],
+  "openingCash": {"B": "125000", "C": "200000", "S": "0"},
+  "openingInvoices": {"INV-07": "S"}
+}
