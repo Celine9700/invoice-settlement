@@ -1,0 +1,44 @@
+{
+  "blockIntervalMs": 50,
+  "cpu": "13th Gen Intel(R) Core(TM) i7-1370P",
+  "go": "go1.25.0",
+  "label": "smoke run on a shared machine",
+  "loadavg": "13.09 17.63 20.86 22/628 197134",
+  "postgres": "16, fsync on, unix socket",
+  "runs": [
+    {
+      "variant": "ledger",
+      "invoices": 1000,
+      "clients": 10,
+      "seconds": 49.788742053,
+      "apiP50Ms": 31.804,
+      "apiP95Ms": 60.79,
+      "apiPosts": 4000,
+      "acceptanceToPostingP50Ms": 402.521,
+      "acceptanceToPostingP95Ms": 1262.397,
+      "recoverySeconds": 0.84970084,
+      "recoveredSettlements": 20,
+      "duplicates": 0,
+      "unmatchedBalances": 0,
+      "errors": null
+    },
+    {
+      "variant": "sql-only",
+      "invoices": 1000,
+      "clients": 10,
+      "seconds": 16.713248426,
+      "apiP50Ms": 8.097,
+      "apiP95Ms": 210.77,
+      "apiPosts": 4000,
+      "acceptanceToPostingP50Ms": null,
+      "acceptanceToPostingP95Ms": null,
+      "recoverySeconds": null,
+      "recoveredSettlements": 0,
+      "duplicates": 0,
+      "unmatchedBalances": 0,
+      "errors": null
+    }
+  ],
+  "simulated": "local devchain; acceptance is a fixture signal, so nothing here measures network finality",
+  "threads": 20
+}

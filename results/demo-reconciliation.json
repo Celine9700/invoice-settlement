@@ -1,0 +1,37 @@
+{
+  "height": 2,
+  "blockHash": "0xab9773bf9cc76742b93e4ac1fbf65237f63ac7d269e3830016a39f1b148f3f15",
+  "rows": [
+    {
+      "owner": "B",
+      "asset": "CASH",
+      "expected": "25000",
+      "observed": "25000",
+      "difference": "0"
+    },
+    {
+      "owner": "C",
+      "asset": "CASH",
+      "expected": "200000",
+      "observed": "200000",
+      "difference": "0"
+    },
+    {
+      "owner": "S",
+      "asset": "CASH",
+      "expected": "100000",
+      "observed": "100000",
+      "difference": "0"
+    },
+    {
+      "owner": "B",
+      "asset": "INV-07",
+      "expected": "1",
+      "observed": "1",
+      "difference": "0"
+    }
+  ],
+  "differences": 0,
+  "journalEntries": 1,
+  "balanced": true
+}
