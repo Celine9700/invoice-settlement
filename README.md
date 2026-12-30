@@ -134,3 +134,8 @@ API times cover the four POST requests per invoice. Recovery is the time from st
 - Reconciliation asks about known holders. An unknown holder would appear as a shortfall at a known one, not by name.
 - The service trusts its RPC endpoint. A node that lies consistently about blocks and balances would not be noticed.
 - No CI configuration.
+
+## License
+
+The original code and documentation are licensed under the [MIT License](LICENSE).
+The compiled contracts include OpenZeppelin code. See the [third-party notices](THIRD_PARTY_NOTICES.md) for its MIT license and copyright notice.
